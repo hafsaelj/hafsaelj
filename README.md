@@ -1,40 +1,76 @@
 <div align="center">
   <img src="victorian-header.png" width="100%" alt="Hafsa Eljabri — Victorian-inspired profile banner" />
-</div><div align="center">Hafsa Eljabri
-Big Data & AI Engineering Student
-ENSA Tétouan · Morocco
+</div>
 
-Exploring the intersection of data, intelligent systems, and technology.
+<h1 align="center">Hafsa Eljabri</h1>
 
-LinkedIn · Email · GitHub
-</div>About
+<p align="center">
+  <b>Big Data &amp; AI Engineering Student</b><br>
+  ENSA Tétouan · Morocco
+</p>
+
+<p align="center">
+  Exploring the intersection of data, intelligent systems, and technology.
+</p>
+
+<p align="center">
+  <a href="#">LinkedIn</a> · <a href="#">Email</a> · <a href="https://github.com/hafsaelj">GitHub</a>
+</p>
+
+---
+
+## About
+
 I'm a Big Data & AI Engineering student interested in data science, machine learning, and building practical technology solutions.
 
 I enjoy exploring data, understanding how intelligent systems work, and developing my skills through academic and personal projects.
 
 Currently focusing on strengthening my practical experience in data analysis, machine learning, and big data technologies.
-Technical Skills
-<div align="center">Programming & Data
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />Data Science & AI
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-7851A9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Deep_Learning-674188?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NLP-967BB6?style=for-the-badge" />Big Data & Databases
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Data_Warehousing-725AC1?style=for-the-badge" />Tools & Infrastructure
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker_Swarm-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Harbor-60B932?style=for-the-badge&logo=harbor&logoColor=white" />
-<img src="https://img.shields.io/badge/GlusterFS-CC3333?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" /></div>Areas of Interest
+
+---
+
+## Technical Skills
+
+<p align="center">
+  <b>Programming &amp; Data</b><br><br>
+  <img src="https://img.shields.io/badge/Python-B39DDB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-CE93D8?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-F48FB1?style=for-the-badge&logo=gnubash&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Data Science &amp; AI</b><br><br>
+  <img src="https://img.shields.io/badge/Pandas-BA9BD9?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-E1A0D0?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-9FA8DA?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-F8A5C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-B39DDB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLP-CE93D8?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>Big Data &amp; Databases</b><br><br>
+  <img src="https://img.shields.io/badge/Apache_Spark-F48FB1?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hadoop-BA9BD9?style=for-the-badge&logo=apachehadoop&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-E1A0D0?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Warehousing-9FA8DA?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>Tools &amp; Infrastructure</b><br><br>
+  <img src="https://img.shields.io/badge/Linux-CE93D8?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F8A5C2?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-B39DDB?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker_Swarm-E1A0D0?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Harbor-9FA8DA?style=for-the-badge&logo=harbor&logoColor=white" />
+  <img src="https://img.shields.io/badge/GlusterFS-F48FB1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tailscale-BA9BD9?style=for-the-badge&logo=tailscale&logoColor=white" />
+</p>
+
+---
+
+## Areas of Interest
+
 <table>
   <tr>
     <td width="50%" align="center">
@@ -56,23 +92,39 @@ Technical Skills
       Linux · Containerization · Distributed systems
     </td>
   </tr>
-</table>Featured Projects
-Containerization & Observability Platform
+</table>
+
+---
+
+## Featured Projects
+
+### Containerization & Observability Platform
+
 A distributed infrastructure project focused on containerization, storage, and monitoring.
 
-Technologies: Docker Swarm · Harbor · GlusterFS · Tailscale · Node Exporter
-Olist — Business Intelligence & Machine Learning
+**Technologies:** Docker Swarm · Harbor · GlusterFS · Tailscale · Node Exporter
+
+### Olist — Business Intelligence & Machine Learning
+
 An analytical project using the Olist dataset, combining data exploration, data warehousing, and machine learning.
 
-Technologies: Python · Pandas · SQL · Machine Learning
-Echoes of Ancient Egypt
+**Technologies:** Python · Pandas · SQL · Machine Learning
+
+### Echoes of Ancient Egypt
+
 An exploratory AI project developed in Jupyter Notebook.
 
-Technologies: Python · Jupyter Notebook
-GitHub Statistics
+**Technologies:** Python · Jupyter Notebook
+
+---
+
+## GitHub Statistics
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hafsaelj&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C7ACD9&text_color=E6DDEC&icon_color=A98BC4" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafsaelj&layout=compact&langs_count=8&hide=Jupyter%20Notebook&hide_border=true&bg_color=0D1117&title_color=C7ACD9&text_color=E6DDEC" />
-</div><div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hafsaelj&show_icons=true&hide_border=false&border_color=B39DDB&bg_color=1E1A2B&title_color=F4B6E0&text_color=E6DDEC&icon_color=CE93D8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafsaelj&layout=compact&langs_count=8&hide=Jupyter%20Notebook&hide_border=false&border_color=B39DDB&bg_color=1E1A2B&title_color=F4B6E0&text_color=E6DDEC" />
+</div>
+
+<div align="center">
   <sub>Learning, building, and growing — one project at a time.</sub>
 </div>
