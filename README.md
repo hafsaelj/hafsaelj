@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#">LinkedIn</a> · <a href="#">Email</a> · <a href="https://github.com/hafsaelj">GitHub</a>
+  <a href="https://www.linkedin.com/in/eljabri-hafsa-6193b8315/">LinkedIn</a> · <a href="mailto:eljabrih114@gmail.com">Email</a> · <a href="https://github.com/hafsaelj">GitHub</a>
 </p>
 
 ---
@@ -122,7 +122,7 @@ An exploratory AI project developed in Jupyter Notebook.
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=hafsaelj&show_icons=true&hide_border=false&border_color=B39DDB&bg_color=1E1A2B&title_color=F4B6E0&text_color=E6DDEC&icon_color=CE93D8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafsaelj&layout=compact&langs_count=8&hide=Jupyter%20Notebook&hide_border=false&border_color=B39DDB&bg_color=1E1A2B&title_color=F4B6E0&text_color=E6DDEC" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafsaelj&layout=compact&langs_count=10&size_weight=0.3&count_weight=0.7&cache_seconds=14400&hide_border=false&border_color=B39DDB&bg_color=1E1A2B&title_color=F4B6E0&text_color=E6DDEC" />
 </div>
 
 <div align="center">
